@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Filter Even Numbers</title>
+</head>
+<body>
+  <h1>Even Numbers from Array</h1>
+
+  <p>Original Array: <span id="original"></span></p>
+  <p>Even Numbers: <span id="even"></span></p>
+
+  <script>
+    const numbers = [1, 2, 3, 4, 5, 6];
+
+    // Filter even numbers using ES6 filter()
+    const evenNumbers = numbers.filter(num => num % 2 === 0);
+
+    // Display results
+    document.getElementById('original').textContent = numbers.join(', ');
+    document.getElementById('even').textContent = evenNumbers.join(', ');
+  </script>
+</body>
+</html>

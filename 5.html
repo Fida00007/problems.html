@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reverse a String</title>
+</head>
+<body>
+  <h1>String Reverser</h1>
+
+  <p>Original String: <span id="original"></span></p>
+  <p>Reversed String: <span id="reversed"></span></p>
+
+  <script>
+    // Function to reverse a string
+    function reverseString(str) {
+      return str.split('').reverse().join('');
+    }
+
+    // Example string
+    const input = "JavaScript";
+
+    // Display original and reversed string
+    document.getElementById('original').textContent = input;
+    document.getElementById('reversed').textContent = reverseString(input);
+  </script>
+</body>
+</html>

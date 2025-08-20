@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merge Arrays Using Spread Operator</title>
+</head>
+<body>
+  <h1>Merge Two Arrays</h1>
+
+  <p>Array A: <span id="arrayA"></span></p>
+  <p>Array B: <span id="arrayB"></span></p>
+  <p>Merged Array: <span id="mergedArray"></span></p>
+
+  <script>
+    // Define the arrays
+    const a = [1, 2];
+    const b = [3, 4];
+
+    // Merge arrays using the spread operator
+    const merged = [...a, ...b];
+
+    // Display the arrays
+    document.getElementById('arrayA').textContent = a.join(', ');
+    document.getElementById('arrayB').textContent = b.join(', ');
+    document.getElementById('mergedArray').textContent = merged.join(', ');
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Print Numbers 1 to 10</title>
+</head>
+<body>
+  <h1>Numbers from 1 to 10</h1>
+  <ul id="number-list"></ul>
+
+  <script>
+    // Loop to print numbers in the console and on the page
+    const list = document.getElementById("number-list");
+
+    for (let i = 1; i <= 10; i++) {
+      console.log(i); // prints to browser console
+
+      // adds number to the HTML list
+      const listItem = document.createElement("li");
+      listItem.textContent = i;
+      list.appendChild(listItem);
+    }
+  </script>
+</body>
+</html>

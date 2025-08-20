@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Find Largest Number</title>
+</head>
+<body>
+  <h1>Find the Largest Number in an Array</h1>
+
+  <p>Array: <span id="array"></span></p>
+  <p>Largest Number: <span id="largest"></span></p>
+
+  <script>
+    // Function to find the largest number
+    function findLargest(arr) {
+      return Math.max(...arr);
+    }
+
+    // Example array
+    const numbers = [3, 8, 2, 15, 6, 20, 4];
+
+    // Display array and largest number
+    document.getElementById('array').textContent = numbers.join(', ');
+    document.getElementById('largest').textContent = findLargest(numbers);
+  </script>
+</body>
+</html>

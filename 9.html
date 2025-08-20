@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Arrow Function Example</title>
+</head>
+<body>
+  <h1>Arrow Function Example</h1>
+
+  <p id="greeting"></p>
+
+  <script>
+    // Arrow function version of greet
+    const greet = name => `Hello, ${name}`;
+
+    // Example usage
+    const message = greet("Alice");
+
+    document.getElementById("greeting").textContent = message;
+  </script>
+</body>
+</html>
